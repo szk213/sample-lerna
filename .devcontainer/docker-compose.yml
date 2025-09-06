@@ -1,0 +1,9 @@
+services:
+  sample-lerna:
+    build: ./
+    tty: true
+    stdin_open: true
+    volumes:
+      - type: bind
+        source: "../"
+        target: "/work"

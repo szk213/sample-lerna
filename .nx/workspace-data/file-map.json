@@ -1,0 +1,80 @@
+{
+  "version": "6.0",
+  "nxVersion": "20.8.2",
+  "pathMappings": {},
+  "nxJsonPlugins": [],
+  "fileMap": {
+    "projectFileMap": {
+      "sample-1": [
+        {
+          "file": "packages/sample-1/README.md",
+          "hash": "401382215490618002"
+        },
+        {
+          "file": "packages/sample-1/__tests__/sample-1.test.js",
+          "hash": "6919434606341457550"
+        },
+        {
+          "file": "packages/sample-1/lib/sample-1.js",
+          "hash": "2088171722295768923"
+        },
+        {
+          "file": "packages/sample-1/package.json",
+          "hash": "5515660421199411130"
+        }
+      ],
+      "sample-2": [
+        {
+          "file": "packages/sample-2/README.md",
+          "hash": "15108269391519842998"
+        },
+        {
+          "file": "packages/sample-2/__tests__/sample-2.test.js",
+          "hash": "10768985048231569964"
+        },
+        {
+          "file": "packages/sample-2/lib/sample-2.js",
+          "hash": "8228776557122971468"
+        },
+        {
+          "file": "packages/sample-2/package.json",
+          "hash": "12193231879079779436"
+        }
+      ]
+    },
+    "nonProjectFiles": [
+      {
+        "file": ".devcontainer/Dockerfile",
+        "hash": "14601285140917906434"
+      },
+      {
+        "file": ".devcontainer/devcontainer.json",
+        "hash": "756373006088134726"
+      },
+      {
+        "file": ".devcontainer/docker-compose.yml",
+        "hash": "3949712822717199718"
+      },
+      {
+        "file": ".gitignore",
+        "hash": "16722851342459420272"
+      },
+      {
+        "file": "lerna.json",
+        "hash": "11714849529567124043"
+      },
+      {
+        "file": "nx.json",
+        "hash": "1921754567074770008"
+      },
+      {
+        "file": "package-lock.json",
+        "hash": "4270921349451595211"
+      },
+      {
+        "file": "package.json",
+        "hash": "12482515874705884974"
+      }
+    ]
+  }
+}
